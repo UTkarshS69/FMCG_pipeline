@@ -152,8 +152,3 @@ flowchart LR
 ```
 
 Products must run before pricing and orders, because both use `silver.products`. The widgets `Catalog` and `Data_Source` default to the values used here, but some table names are hardcoded to `fmcg`.
-
-## Known issues
-- The incremental load writes to `gold.orders`, but recalculates months from `gold.sb_fact_orders`, so new orders do not reach `fact_orders`.
-- Incremental Silver reads all of `bronze.orders` instead of only the staged new rows.
-- The price merge matches on `product_code` alone, and can fail when the source has several years per product.
