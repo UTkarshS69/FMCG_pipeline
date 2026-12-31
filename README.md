@@ -1,6 +1,6 @@
 # FMCG Pipeline
 
-![Animated data flow from S3 through Bronze, Silver and Gold](assets/pipeline.svg)
+![Animated data flow from S3 through Bronze, Silver and Gold](pipeline.svg)
 
 A **Databricks** data engineering project that brings the data of a child company, **Sports Bar**, into the data model of its parent FMCG company. It uses **PySpark** and **Delta Lake** in a **medallion architecture** (Bronze → Silver → Gold).
 
